@@ -1,0 +1,6 @@
+{
+  "name": "Sanjoy Catch",
+  "description": "A fun Android Canvas game where Sanjoy catches cigarettes for points while dodging apples and bananas!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
